@@ -1,3 +1,13 @@
 {
-  "games" : [ ]
+  "games" : [ {
+    "id" : 844890,
+    "name" : "World of Warships — Starter Pack: Ishizuchi",
+    "url" : "https://store.steampowered.com/app/844890/World_of_Warships_Starter_Pack_Ishizuchi/?snr=1_7_7_2300_150_1",
+    "freeUntil" : "2026-12-26T01:00:00"
+  }, {
+    "id" : 3896600,
+    "name" : "Edge of Memories - Legacy Costume Pack",
+    "url" : "https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_2300_150_2",
+    "freeUntil" : "2026-12-17T16:00:00"
+  } ]
 }
