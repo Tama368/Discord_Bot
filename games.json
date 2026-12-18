@@ -5,9 +5,14 @@
     "url" : "https://store.steampowered.com/app/844890/World_of_Warships_Starter_Pack_Ishizuchi/?snr=1_7_7_2300_150_1",
     "freeUntil" : "2026-12-26T01:00:00"
   }, {
-    "id" : 3896600,
-    "name" : "Edge of Memories - Legacy Costume Pack",
-    "url" : "https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_2300_150_2",
-    "freeUntil" : "2026-12-17T16:00:00"
+    "id" : 222621,
+    "name" : "The Holiday Express",
+    "url" : "https://store.steampowered.com/app/222621/The_Holiday_Express/?snr=1_7_7_2300_150_3",
+    "freeUntil" : "2027-01-05T01:00:00"
+  }, {
+    "id" : 4680240,
+    "name" : "Train Sim World® 7: Metrolink Holiday Train Pack",
+    "url" : "https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/?snr=1_7_7_2300_150_4",
+    "freeUntil" : "2027-01-05T01:00:00"
   } ]
 }
